@@ -1,10 +1,10 @@
 # Project Plan
 
-GreenSpend Tracker: A simple Personal Expense Tracker with a light-green financial motif. Features a "Total Spent" card, a list of recent transactions (Red for Food, Blue for Transport), and a FAB to add expenses via a BottomSheet. Built with Jetpack Compose and Material 3.
+Expense Tracker: A simple Personal Expense Tracker with a light-green financial motif. Features a "Total Spent" card, a list of recent transactions (Red for Food, Blue for Transport), and a FAB to add expenses via a BottomSheet. Built with Jetpack Compose and Material 3.
 
 ## Project Brief
 
-# Project Brief: GreenSpend Tracker
+# Project Brief: Expense Tracker Tracker
 
 ## Features
 - **Financial Summary Dashboard**: A high-impact "Total Spent" card at the top of the screen featuring a light-green financial motif to provide immediate spending insights.
